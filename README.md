@@ -1,5 +1,9 @@
 # PRESS F1
 
+![The power-on screen: CMOS Checksum Bad, Press F1 to Run SETUP](media/card.png)
+
+**Live:** https://saulofilho.github.io/press-f1/
+
 An ode to the power-on self test of a summer 1999 PC: the memory count, the
 drives answering one by one, `CMOS Checksum Bad`, and the blue Setup behind F1.
 
