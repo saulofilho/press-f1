@@ -94,4 +94,10 @@ function fit() {
 addEventListener('resize', fit); fit();
 $('note').dataset.text = $('note').textContent;
 
-if (new URLSearchParams(location.search).get('power') === 'on') power(true);
+if (new URLSearchParams(location.search).get('power') === 'on') {
+  power(true);
+  // Browsers hold audio until a gesture: start it on the first click or key.
+  const wake = () => { snd.init(); if (powered) snd.fan(true); };
+  addEventListener('pointerdown', wake, { once: true });
+  addEventListener('keydown', wake, { once: true });
+}
