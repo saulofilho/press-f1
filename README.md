@@ -190,9 +190,11 @@ the black is made transparent, so the file goes straight onto a black tee.
 On a laptop without function keys, or on a phone, the blue keypad under the
 screen sends the same keys. On a Mac you may need **fn** with F1, F2 and F10.
 
-The buttons under the screen: **Power**, **Reset**, **Pull battery**,
+The front panel under the screen: **Power**, **Reset**, **Pull battery**,
 **Sound** (fan, drive and speaker on or off), **CRT** (scan lines and glow on
-or off) and **Print the shirt**.
+or off) and **Print the shirt**. A switch that is on shows in yellow. With the
+keyboard: **Alt+P**, **Alt+R**, **Alt+B**, **Alt+S**, **Alt+C** and **Alt+T**
+(Option on a Mac).
 
 ## Run it locally
 
@@ -229,12 +231,16 @@ power button (the sound starts on your first click).
 - **Sound is synthesized** with Web Audio: a square-wave PC speaker, filtered
   noise clicks for the drive heads, a low sine for the spindle and looped
   noise for the fan.
-- No libraries, no build step: vanilla ES modules, about 1,100 lines.
+- **The front panel and keypad** under the screen are drawn in text-mode
+  cells by [Cellframe](https://github.com/saulofilho/cellframe), our own TUI
+  kit, in its PRESS F1 theme (the same EGA attributes as Setup). It is copied
+  into `vendor/cellframe/`; the buttons stay real buttons.
+- No outside libraries, no build step: vanilla ES modules, about 1,100 lines.
 
 ## Files
 
 ```
-index.html        page, layout, buttons, share tags
+index.html        page, layout, front panel and keypad, share tags
 favicon.svg       the icon
 src/main.js       power, reset, keys, buttons, print export
 src/screen.js     80x25 text mode and renderer
@@ -248,6 +254,7 @@ src/cmos.js       settings, defaults, checksum, clock
 src/machine.js    run generations, waits, key input
 src/sound.js      speaker, drive, spindle and fan
 media/            screenshots, GIFs, share card, icon
+vendor/cellframe/ the TUI kit that draws the front panel and keypad
 ```
 
 ## Names and marks
