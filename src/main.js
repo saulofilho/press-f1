@@ -85,11 +85,13 @@ function shirt() {
 }
 
 function fit() {
-  const w = Math.min(innerWidth - 48, 1120, (innerHeight - 170) * 4 / 3);
+  // clientWidth: on a phone innerWidth grows with whatever sticks out of the page
+  const across = document.documentElement.clientWidth, frame = across <= 600 ? 48 : 72;
+  const w = Math.min(across - frame, 1120, (innerHeight - 170) * 4 / 3);
   const h = w * 0.75;
-  document.documentElement.style.setProperty('--w', `${Math.max(w, 280)}px`);
-  document.documentElement.style.setProperty('--h', `${Math.max(h, 210)}px`);
-  document.documentElement.style.setProperty('--line', `${Math.max(h, 210) / 400}px`);
+  document.documentElement.style.setProperty('--w', `${Math.max(w, 240)}px`);
+  document.documentElement.style.setProperty('--h', `${Math.max(h, 180)}px`);
+  document.documentElement.style.setProperty('--line', `${Math.max(h, 180) / 400}px`);
 }
 addEventListener('resize', fit); fit();
 $('note').dataset.text = $('note').textContent;

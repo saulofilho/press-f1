@@ -62,6 +62,14 @@
   #bar :is(#b-reset, #b-battery, #b-shirt):not(:focus-visible) { color: #ffffff; }
   #note { margin: 0; text-align: center; max-width: var(--w); color: #666; }
   #note.hot { color: #ffff55; }
+  /* a phone: less frame, and the keypad's 51 cells always fit across */
+  @media (max-width: 600px) {
+    main { padding: 16px 14px; }
+    #tube { padding: 10px; }
+    #glass { inset: 10px; }
+    #panels { max-width: none; --cf-size: min(13px, calc((100vw - 28px) / 31.4)); }
+    #note { max-width: calc(100vw - 28px); }
+  }
 </style>
 <script defer src="pwa.js"></script>
 </head>

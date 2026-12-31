@@ -1,6 +1,6 @@
 // Made by pwa-kit/build.mjs: do not edit by hand. Run it again after adding, removing or renaming files.
 // Online, the site always wins and the stored copy is refreshed. Offline, or when a page takes over 4 s, the stored copy opens.
-const PREFIX = "press-f1-offline-", CACHE = PREFIX + "f74e086f53db";
+const PREFIX = "press-f1-offline-", CACHE = PREFIX + "4002023adb8b";
 const FILES = [
  "favicon.svg",
  "icons/180.png",
