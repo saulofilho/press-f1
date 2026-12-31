@@ -23,6 +23,7 @@ visits, so the PC remembers your settings until you pull the battery.
 - [Little stories hidden in it](#little-stories-hidden-in-it)
 - [Print the shirt](#print-the-shirt)
 - [Keys](#keys)
+- [Install it](#install-it)
 - [Run it locally](#run-it-locally)
 - [How it is made](#how-it-is-made)
 - [Files](#files)
@@ -195,6 +196,10 @@ The front panel under the screen: **Power**, **Reset**, **Pull battery**,
 or off) and **Print the shirt**. A switch that is on shows in yellow. With the
 keyboard: **Alt+P**, **Alt+R**, **Alt+B**, **Alt+S**, **Alt+C** and **Alt+T**
 (Option on a Mac).
+
+## Install it
+
+PRESS F1 is an app: install it from the browser menu ("Install", or "Add to Home Screen" on a phone) and it opens in its own window, also without internet. `sw.js` lists the files it keeps; it is generated, and needs a rebuild when a file is added, renamed or removed.
 
 ## Run it locally
 
